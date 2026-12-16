@@ -1,0 +1,4 @@
+{
+  "cached":{"commit":"paper-a1","fixture":"catalog-r3","toolchain":"python-demo","suite":"book-search","result":"fail"},
+  "clean":{"commit":"paper-a1","fixture":"catalog-r3","toolchain":"python-demo","suite":"book-search","result":"pass"}
+}
